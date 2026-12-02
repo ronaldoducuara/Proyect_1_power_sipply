@@ -1,0 +1,42 @@
+Added Component: Designator=D400(D_Schottky_30V_200mA_SOT23-3_1)
+Add component (AddParameter): Name = "Alternate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/onsemi/SBAT54SLT1G/3062594"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified by"; Value = "R.Ducuara"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20261120"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Taiwan Semiconductor Corporation"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "MBRAD1060H"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reel Stock"; Value = "N/A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "1801-MBRAD1060HCT-ND"; VariantName = "[No Variations]"
+Added Component: Designator=D500(D_Schottky_30V_200mA_SOT23-3_1)
+Add component (AddParameter): Name = "Alternate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/onsemi/SBAT54SLT1G/3062594"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified by"; Value = "R.Ducuara"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20261120"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Taiwan Semiconductor Corporation"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "MBRAD1060H"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reel Stock"; Value = "N/A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "1801-MBRAD1060HCT-ND"; VariantName = "[No Variations]"
+Added Component: Designator=D600(D_Schottky_30V_200mA_SOT23-3_1)
+Add component (AddParameter): Name = "Alternate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/onsemi/SBAT54SLT1G/3062594"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified by"; Value = "R.Ducuara"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20261120"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Taiwan Semiconductor Corporation"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "MBRAD1060H"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reel Stock"; Value = "N/A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "1801-MBRAD1060HCT-ND"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=D400-1
+Added Pin To Net: NetName=NetC400_2 Pin=D400-3
+Added Pin To Net: NetName=-12V Pin=D500-1
+Added Pin To Net: NetName=NetC500_2 Pin=D500-3
+Added Pin To Net: NetName=GND Pin=D600-1
+Added Pin To Net: NetName=NetC600_2 Pin=D600-3
+Added Member To Class: ClassName=202_DC-DC Member=Component D400 60V 10A
+Added Member To Class: ClassName=203_DC-DC Member=Component D500 60V 10A
+Added Member To Class: ClassName=204_DC-DC Member=Component D600 60V 10A

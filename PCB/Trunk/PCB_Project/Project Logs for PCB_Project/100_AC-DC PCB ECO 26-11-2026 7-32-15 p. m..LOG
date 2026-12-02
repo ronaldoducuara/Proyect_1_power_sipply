@@ -1,0 +1,30 @@
+Added Component: Designator=T100(TP_TH_30mil)
+Add component (AddParameter): Name = "Last modified by"; Value = "J.Jaramillo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20240310"; VariantName = "[No Variations]"
+Added Component: Designator=T200(TP_TH_30mil)
+Add component (AddParameter): Name = "Last modified by"; Value = "J.Jaramillo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20240310"; VariantName = "[No Variations]"
+Added Component: Designator=T300(TP_TH_30mil)
+Add component (AddParameter): Name = "Last modified by"; Value = "J.Jaramillo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20240310"; VariantName = "[No Variations]"
+Added Component: Designator=T400(TP_TH_30mil)
+Add component (AddParameter): Name = "Last modified by"; Value = "J.Jaramillo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20240310"; VariantName = "[No Variations]"
+Added Component: Designator=T500(TP_TH_30mil)
+Add component (AddParameter): Name = "Last modified by"; Value = "J.Jaramillo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20240310"; VariantName = "[No Variations]"
+Added Component: Designator=T600(TP_TH_30mil)
+Add component (AddParameter): Name = "Last modified by"; Value = "J.Jaramillo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20240310"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+24V Pin=T100-1
+Added Pin To Net: NetName=+12V Pin=T200-1
+Added Pin To Net: NetName=+5V Pin=T300-1
+Added Pin To Net: NetName=+3.3V Pin=T400-1
+Added Pin To Net: NetName=-12V Pin=T500-1
+Added Pin To Net: NetName=+1.25-15V Pin=T600-1
+Added Member To Class: ClassName=100_AC-DC Member=Component T100 +24V
+Added Member To Class: ClassName=200_DC-DC Member=Component T200 +12V
+Added Member To Class: ClassName=201_DC-DC Member=Component T300 TP_1P
+Added Member To Class: ClassName=202_DC-DC Member=Component T400 +3.3V
+Added Member To Class: ClassName=203_DC-DC Member=Component T500 -12V
+Added Member To Class: ClassName=204_DC-DC Member=Component T600 +1.25-15V

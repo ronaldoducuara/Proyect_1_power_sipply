@@ -1,0 +1,50 @@
+Add component: Footprint Not Found D_Bridge_1000V_25A_KBPC_FP
+Added Component: Designator=C404(RADIAL-CAN-SMD_Diax8mm_Hx10.2mm)
+Add component (AddParameter): Name = "Alternate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Mouser"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.mouser.com/ProductDetail/Panasonic/EEE-FT1H221AP?qs=CMJjuEs1%252BuFFGBuxQbDfDA=="; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified by"; Value = "J.Jaramillo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20240309"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Panasonic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "EEE-FT1H221AP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reel stock"; Value = "N/A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Mouser"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "667-EEE-FT1H221AP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Usage"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "220uF"; VariantName = "[No Variations]"
+Added Component: Designator=C405(RADIAL-CAN-SMD_Diax8mm_Hx10.2mm)
+Add component (AddParameter): Name = "Alternate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Mouser"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.mouser.com/ProductDetail/Panasonic/EEE-FT1H221AP?qs=CMJjuEs1%252BuFFGBuxQbDfDA=="; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified by"; Value = "J.Jaramillo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20240309"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Panasonic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "EEE-FT1H221AP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reel stock"; Value = "N/A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Mouser"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "667-EEE-FT1H221AP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Usage"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "220uF"; VariantName = "[No Variations]"
+Add component: Footprint Not Found D_Schottky_60V_10A_ThinDPAK
+Add component: Footprint Not Found D_Schottky_60V_10A_ThinDPAK
+Add component: Footprint Not Found D_Schottky_60V_10A_ThinDPAK
+Add Pin To Net: Unknown Pin: Pin BR100-1
+Add Pin To Net: Unknown Pin: Pin BR100-2
+Add Pin To Net: Unknown Pin: Pin BR100-3
+Add Pin To Net: Unknown Pin: Pin BR100-4
+Added Pin To Net: NetName=+3.3V Pin=C404-1
+Added Pin To Net: NetName=GND Pin=C404-2
+Added Pin To Net: NetName=+3.3V Pin=C405-1
+Added Pin To Net: NetName=GND Pin=C405-2
+Add Pin To Net: Unknown Pin: Pin D400-1
+Add Pin To Net: Unknown Pin: Pin D400-3
+Add Pin To Net: Unknown Pin: Pin D500-1
+Add Pin To Net: Unknown Pin: Pin D500-3
+Add Pin To Net: Unknown Pin: Pin D600-1
+Add Pin To Net: Unknown Pin: Pin D600-3
+Add Class Member: Failed to add class member : Component BR100 1000V 25A
+Added Member To Class: ClassName=202_DC-DC Member=Component C404 220uF 50V
+Added Member To Class: ClassName=202_DC-DC Member=Component C405 220uF 50V
+Add Class Member: Failed to add class member : Component D400 60V 10A
+Add Class Member: Failed to add class member : Component D500 60V 10A
+Add Class Member: Failed to add class member : Component D600 60V 10A

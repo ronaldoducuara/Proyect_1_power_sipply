@@ -1,0 +1,26 @@
+Add component: Footprint Not Found D_Bridge_1000V_25A_KBPC_FP
+Add component: Footprint Not Found WCAP-PSLP_6.3X5.8(DXL)
+Add component: Footprint Not Found WCAP-PSLP_6.3X5.8(DXL)
+Add component: Footprint Not Found D_Schottky_60V_10A_ThinDPAK
+Add component: Footprint Not Found D_Schottky_60V_10A_ThinDPAK
+Add component: Footprint Not Found D_Schottky_60V_10A_ThinDPAK
+Add Pin To Net: Unknown Pin: Pin BR100-1
+Add Pin To Net: Unknown Pin: Pin BR100-2
+Add Pin To Net: Unknown Pin: Pin BR100-3
+Add Pin To Net: Unknown Pin: Pin BR100-4
+Add Pin To Net: Unknown Pin: Pin C404-1
+Add Pin To Net: Unknown Pin: Pin C404-2
+Add Pin To Net: Unknown Pin: Pin C405-1
+Add Pin To Net: Unknown Pin: Pin C405-2
+Add Pin To Net: Unknown Pin: Pin D400-1
+Add Pin To Net: Unknown Pin: Pin D400-3
+Add Pin To Net: Unknown Pin: Pin D500-1
+Add Pin To Net: Unknown Pin: Pin D500-3
+Add Pin To Net: Unknown Pin: Pin D600-1
+Add Pin To Net: Unknown Pin: Pin D600-3
+Add Class Member: Failed to add class member : Component BR100 1000V 25A
+Add Class Member: Failed to add class member : Component C404 220uF
+Add Class Member: Failed to add class member : Component C405 220uF
+Add Class Member: Failed to add class member : Component D400 60V 10A
+Add Class Member: Failed to add class member : Component D500 60V 10A
+Add Class Member: Failed to add class member : Component D600 60V 10A

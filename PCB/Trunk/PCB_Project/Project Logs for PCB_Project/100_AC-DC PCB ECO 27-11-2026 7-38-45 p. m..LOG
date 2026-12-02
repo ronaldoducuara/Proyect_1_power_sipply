@@ -1,0 +1,13 @@
+Removed Pin From Net: NetName=+12V Pin=U200-7
+Removed Pin From Net: NetName=+24V Pin=U300-7
+Removed Pin From Net: NetName=+24V Pin=U400-7
+Added Pin To Net: NetName=GND Pin=C201-N
+Added Pin To Net: NetName=GND Pin=C202-2
+Added Pin To Net: NetName=GND Pin=U200-8
+Added Member To Class: ClassName=100_AC-DC Member=Component C100 C_Alum_2200uF_50V_D18
+Added Member To Class: ClassName=100_AC-DC Member=Component C101 C_Alum_2200uF_50V_D18
+Added Member To Class: ClassName=100_AC-DC Member=Component C102 C_Alum_2200uF_50V_D18
+Added Member To Class: ClassName=100_AC-DC Member=Component C103 C_Alum_2200uF_50V_D18
+Added Member To Class: ClassName=100_AC-DC Member=Component C104 C_Alum_2200uF_50V_D18
+Added Member To Class: ClassName=100_AC-DC Member=Component C105 100nF 100V
+Added Member To Class: ClassName=100_AC-DC Member=Component T100 +24V
